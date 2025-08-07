@@ -1,0 +1,94 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="styles.css">
+
+        <title>Geology, Unit 1</title>
+    </head>
+
+    <body>
+        <!--top navigation-->
+        <div class="topnav">
+            <a class="active" href="index.html">Home</a>
+            <a href="Unit1.html" >Geology Unit</a>
+            <a href="Unit2.html">Astronomy Unit</a>
+            <a href="Unit3.html">Climate Unit</a>
+        </div>
+
+        <h1>Geology, Unit 1</h1>
+
+        <!--create flexbox container for unit images and summary-->
+        <div class = "flexbox-container">
+    
+            <div class = "flexbox-item flexbox-item-1"><img src = "https://geology.com/rocks/pictures/granite-coarse-grained-380.jpg" alt = "granite"></div>
+            <div class = "flexbox-item flexbox-item-2">
+                <h3>Summary</h3>
+                <p>How does the substructure of Vermont rocks affect the properties of the rocks? What geologic events could have created common Vermont Rocks?</p>
+            </div>
+            <div class = "flexbox-item flexbox-item-3"><img src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeBWFYMxDjdnymEAtjOnGS1Q-kQMIzrWOdlQ&s" alt = "geologist tools"></div>
+        </div>
+        
+        <!--list of PIs-->
+        <h3><u> Unit Performance Indicators</u></h3>
+        <ul>
+            <li>Science Concepts: Structure & Function (SC1a)</li>
+            <li>Science Concepts: Change, Cause, & Effect (SC1c)</li>
+            <li>Science Practices: Conduct an Investigation (SC2a)</li>
+        </ul>
+        
+        <!--create table with the unit details-->
+            <table>
+            <thead>
+                <style>
+                    table,
+                    td{border:1px solid #0a0909;} 
+                    thead{background-color:#E36414;color:#0a0909;}
+                    th,td{padding:8px;}
+                </style>               
+            <tr>
+                <td><b># Lessons</b></td>
+                <td><b># Formatives</b></td>
+                <td><b>Type of Summative</b></td>
+            </tr>
+            </thead>
+            <tr>
+                <td >22</td>
+                <td>2</td>
+                <td>Rock identification and in class paper summative</td>
+            </tr>
+            
+        </table>
+
+        <!--when pressed, the button opens up tests questions-->
+        <button id="questionButton">Try Example Test Questions!</button>
+
+    </body>
+    <script>
+        const button = document.getElementById("questionButton");
+        const listItems = document.querySelectorAll('li');
+        
+        //use an eventlistener to open a page of test questions with the button is pressed
+        function handleClick() {
+            window.open("Unit1TestQuestions.html");
+        }
+
+        button.addEventListener("click", handleClick);
+
+        //add a listenerevent to highlight text when mouse hovers over it
+        listItems.forEach(item => {
+            item.addEventListener('mouseover', () => {
+                item.style.backgroundColor = "#9A031E"; 
+                item.style.color = "#E36414";
+            });
+
+            item.addEventListener('mouseout', () => {
+            item.style.backgroundColor = ''; 
+            });
+    });
+    </script>
+
+    <footer>
+       
+    </footer>
+</html>

@@ -1,0 +1,125 @@
+/* Text formatting 
+Pallette: https://coolors.co/palette/5f0f40-9a031e-fb8b24-e36414-0f4c5c
+*/
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    color: #5F0F40;
+}
+
+h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+
+p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+ol {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    list-style-type: upper-roman;
+}
+
+ul {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    list-style-type: square;
+}
+table {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-spacing: 10px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+button {
+    background-color: #9A031E;
+    color: #FB8B24;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    margin: 10px;
+}
+/* Style the top navigation bar */
+.topnav {
+    display: flex;
+    background-color: #FB8B24;
+    justify-content: start;
+    padding: 10px;
+    column-gap: 20px;
+}
+
+/* Adjust for window size */
+@media screen and (max-width: 700px) {
+    .row, .navbar , .topnav{
+        flex-direction: column;
+    }
+}
+
+/* Style the footer */
+.footer {
+    display: flex;
+    background-color: #FB8B24;
+    color: #0F4C5C;
+    flex-direction: column;
+    align-items: center;
+    align-content: flex-start;
+}
+
+/* Style the Unit pages */
+.flexbox-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.flexbox-item {
+    max-width: 400px;
+    border: 3px solid #333;
+}
+
+.flexbox-item-1 {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain; 
+}
+
+.flexbox-item-2 {
+    min-height: 200px;
+    flex-grow: 4;
+}
+
+.flexbox-item-3 {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain; 
+}
+
+/*style the form*/
+form {
+  width: 60vw;
+  max-width: 400px;
+  min-width: 200px;
+  margin: 0 auto;
+  padding-bottom: 2em;
+}
+
+label {
+    display: block;
+    margin: 5px;
+}
+input,
+textarea,
+select {
+  margin: 10px 0 0 0;
+  width: 100%;
+  min-height: 2em;
+}
+
+.inline {
+  width: unset;
+  margin: 0 0.5em 0 0;
+  vertical-align: middle;
+}

@@ -1,0 +1,94 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <link rel="stylesheet" href="styles.css">
+
+        <title>Astronomy, Unit 2</title>
+    </head>
+
+    <body>
+        <!--top navigation-->
+        <div class="topnav">
+            <a class="active" href="index.html">Home</a>
+            <a href="Unit1.html" >Geology Unit</a>
+            <a href="Unit2.html">Astronomy Unit</a>
+            <a href="Unit3.html">Climate Unit</a>
+        </div>
+
+        <h1>Astronomy, Unit 2</h1>
+        <!--create flexbox container for unit images and summary-->
+        <div class = "flexbox-container">
+    
+            <div class = "flexbox-item flexbox-item-1"><img src = "HRdiagram.jpg" alt = "HR Diagram"></div>
+            <div class = "flexbox-item flexbox-item-2">
+                <h3>Summary</h3>
+                <p>I can use evidence to explain the relationships between matter and energy in the context of fusion in a star. 
+                    I can use evidence to support my explanation of how the factors affect the processes in a star.
+                    I can identify patterns in data to make and support claims.</p>
+            </div>
+            <div class = "flexbox-item flexbox-item-3"><img src = "galaxy.jpg" alt = "galaxy"></div>
+        </div>
+
+        <!--list of PIs-->
+        <h3><u> Unit Performance Indicators</u></h3>
+        <ul>
+            <li>Science Concepts: Matter & Energy (SC1b)</li>
+            <li>Science Concepts: Change, Cause, & Effect (SC1c)</li>
+            <li>Science Practices: Analysis (SC2c)</li>
+        </ul>
+        
+        <!--create table with the unit details-->
+            <table>
+            <thead>
+                <style>
+                    table,
+                    td{border:1px solid #0a0909;} 
+                    thead{background-color:blanchedalmond;color:#0a0909;}
+                    th,td{padding:8px;}
+                </style>               
+            <tr>
+                <td><b># Lessons</b></td>
+                <td><b># Formatives</b></td>
+                <td><b>Type of Summative</b></td>
+            </tr>
+            </thead>
+            <tr>
+                <td >14</td>
+                <td>1</td>
+                <td>In class paper summative</td>
+            </tr>
+            
+        </table>
+        <!--when pressed, the button opens up tests questions-->
+        <button id="questionButton">Try Example Test Questions!</button>
+
+    </body>
+    <script>
+        const button = document.getElementById("questionButton");
+        const listItems = document.querySelectorAll('li');
+        
+        //use an eventlistener to open a page of test questions with the button is pressed
+        function handleClick() {
+            window.open("Unit2TestQuestions.html");
+        }
+
+        button.addEventListener("click", handleClick);
+
+        //add a listenerevent to highlight text when mouse hovers over it
+        listItems.forEach(item => {
+            item.addEventListener('mouseover', () => {
+                item.style.backgroundColor = "#9A031E"; 
+                item.style.color = "#E36414";
+            });
+
+            item.addEventListener('mouseout', () => {
+            item.style.backgroundColor = ''; 
+            });
+    });
+    </script>        
+
+    <footer>
+       
+    </footer>
+</html>

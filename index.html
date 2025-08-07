@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <title>First Project</title>
+    </head>
+
+    <body>
+        <!--top navigation-->
+        <div class="topnav">
+            <a class="active" href="index.html">Home</a>
+            <a href="Unit1.html" >Geology Unit</a>
+            <a href="Unit2.html">Astronomy Unit</a>
+            <a href="Unit3.html">Climate Unit</a>
+        </div>
+
+        <!--information about the class-->
+        <h1>9th Grade Earth Science Curriculum</h1>
+        <p>This curriculum supports the 9th grade experience. It is the introduction to students' science career  at U-32 high school.</p>
+        <h3>Explore the units:</h3>
+        <ol>
+            <li>Geology</li>
+            <li>Climate Science</li>
+            <li>Astronomy</li>
+        
+        </ol>
+      
+    <footer>
+        <!--footer with website creation-->
+        <div class="footer">
+            <p style="color:#0F4C5C"><em>created by Christine Fitch</em></p>
+            <p style="color:#0F4C5C"><em>Last Updated: July 2025</em></p>
+        </div>
+    </footer>
+    </body>
+
+    <script>
+        //add a listenerevent to highlight text when mouse hovers over it
+        const listItems = document.querySelectorAll('li');
+
+        listItems.forEach(item => {
+            item.addEventListener('mouseover', () => {
+                item.style.backgroundColor = "#9A031E"; 
+                item.style.color = "#E36414";
+            });
+
+            item.addEventListener('mouseout', () => {
+            item.style.backgroundColor = ''; 
+            });
+    });
+    </script>
+</html>

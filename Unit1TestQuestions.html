@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Unit 1 Practice Questions</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    
+    <h1>Unit 1 questions</h1>
+    <!--a form that asks the user example tests questions-->
+    <form action='resultsUnit1.html' method="GET" onsubmit="validate(event);">
+      
+      <label for = "question1">What is the grain size for basalt? 
+        <select id = "question1" required>
+            <option>(select one)</option>
+            <option>fine</option>
+            <option>medium</option>
+            <option>coarse</option>
+        </select>
+      </label>
+      
+        <p>What observable properties would help you identify pumice?</p>
+        <input type="radio" id="option1" name="question2" value="value1" class="inline">
+        <label for="option1">It is light in color and has a medium grain size</label><br>
+
+        <input type="radio" id="option2" name="question2" value="value2" class="inline">
+        <label for="option2">It is light in color and is vesicular.</label><br>
+
+        <input type="radio" id="option3" name="question2" value="value3" class="inline">
+        <label for="option3">It is dark in color and is vesicular.</label>
+
+         <label for="question3">How does the composition (what the rock is made of) of basalt result in its observable properties:
+            <textarea id="question3" name="question3" rows="3" cols="30" ></textarea>
+         </label>
+
+        <input type="submit" value="Submit" />
+    </form>
+  </body>
+  <script>
+        //validate form
+        function validate() {
+            event.preventDefault(); 
+            var question1 = document.getElementById("question1").value;            
+            var question2 = document.getElementsByName("question2");
+            var question3 = document.getElementById("question3").value;
+
+            //make sure that question 1 is answered
+            if (question1 == "(select one)") {
+                alert("Please answer question 1");
+
+            }
+            else {
+                //score question 1
+                if (question1 === "fine"){
+                    localStorage.setItem("question1Score", "correct");  
+                }
+                else {
+                    localStorage.setItem("question1Score", "wrong");
+                }
+                
+                let question2Selection = "";
+                //loop through radio options (quesiton 2) to find the selected one
+                for (let i = 0; i < question2.length; i++){
+                    if (question2[i].checked) {
+                        question2Selection = i;
+                    }  
+                }
+                //score question 2
+                if (question2Selection == "1"){
+                     localStorage.setItem("question2Score", "correct");  
+                 }
+                 else {
+                     localStorage.setItem("question2Score", "wrong");
+                 }
+
+                //store response to question 3 for reference on results page
+                localStorage.setItem("question3", question3);
+                
+                //open results page
+                window.location.href = "resultsUnit1.html"; 
+                form.submit();
+            }
+            return false;
+        }
+ 
+
+  </script>
+</html>

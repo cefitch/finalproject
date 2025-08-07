@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Summative Preparedness</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--the users results from the example test questions are displayed here-->
+    <h3>Results from the example questions:</h3>
+    <ul>
+        <li id = "question1"></li>
+        <li id = "question2"></li>
+    </ul>
+
+    <p style="background-color: #FB8B24" id = "score">
+    
+    <!--
+        the user is given instructions on how to self-assess their level 3 question
+        the level 3 question from the previous page is displayed on this page
+    -->
+    <p style="text-decoration: underline">Self-Assess on your level 3 response</p>
+    <p id = "question3" style="font-style: italic"></p>
+    
+    <p>For a level 3 response, it must include:</p>
+    <ul>
+        <li>a claim</li>
+        <li>Data to support that claim and explanation for how it supports your claim</li>
+        <li>An explanation of why Vermont’s climate is changing</li>
+        <li>An explanation of how silvopasture can or cannot be a solution in mitigating (reducing/stopping) the change to Vermont’s climate</li>
+    </ul>
+
+    </body>
+    <footer>
+            <div class="topnav">
+            <a class="active" href="index.html">Home</a>
+            <a href="Unit1.html" >Geology Unit</a>
+            <a href="Unit2.html">Astronomy Unit</a>
+            <a href="Unit3.html">Climate Unit</a>
+        </div>
+    </footer>
+
+  <script>
+    const question1 = localStorage.getItem("question1Score");
+    const question2 = localStorage.getItem("question2Score");
+    const question3 = localStorage.getItem("question3");
+    const needsPracticeWith = []; //an array to store the missed questions
+    const button = document.getElementById("btnLevel3Assesment");
+    const question3Selection = "";
+
+    document.getElementById("question1").textContent = `You got the level 1 question ${question1}`;
+    document.getElementById("question2").textContent = `You got the level 2 question ${question2}`;
+    document.getElementById("question3").textContent = question3;
+
+    
+    //update currentUnderstanding
+    if (question1 == "wrong") {
+        needsPracticeWith.push("level 1");
+    }
+    if (question2 == "wrong") {
+        needsPracticeWith.push("level 2");
+    }
+    if (question3Selection == "1") {
+        needsPracticeWith.push("level 3");
+    }
+    
+
+    //loop through the array to determine what the student needs to practice
+    let suggestedPractice = "";
+    for (let i = 0; i < needsPracticeWith.length; i++) {
+        suggestedPractice = suggestedPractice + needsPracticeWith[i] + " ";
+        if (i < needsPracticeWith.length - 1) {
+            suggestedPractice += ", "
+        }
+    }
+     //update the page to tell the student when they need to keep practicing
+    if (suggestedPractice.length == 0) {
+        document.getElementById("score").textContent = `You are ready for the summative!`;
+
+    }
+    else {
+        document.getElementById("score").textContent = `Keep practicing ${suggestedPractice} questions`;
+    }    
+   
+  </script>
+
+</html>

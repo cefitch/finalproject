@@ -1,0 +1,97 @@
+<html>
+    <head>
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <link rel="stylesheet" href="styles.css">
+
+        <title>Climate Change, Unit 3</title>
+    </head>
+
+    <body>
+        <!--top navigation-->
+        <div class="topnav">
+            <a class="active" href="index.html">Home</a>
+            <a href="Unit1.html" >Geology Unit</a>
+            <a href="Unit2.html">Astronomy Unit</a>
+            <a href="Unit3.html">Climate Unit</a>
+        </div>
+
+        <h1>Climate Change, Unit 3</h1>
+        <!--create flexbox container for unit images and summary-->
+        <div class = "flexbox-container">
+    
+            <div class = "flexbox-item flexbox-item-1"><img src = "NatClimateAssessment.jpg" alt = "Predications for US"></div>
+            <div class = "flexbox-item flexbox-item-2">
+                <h3>Summary</h3>
+                <p>The unit will look at the effect of climate change on Vermonters specifically those who economically disadvantaged and live in flood plains. 
+                    Bison grazing is a practice that was used by native americans prior to colonization and settlers moving West. 
+                    Students will learn about this practice that was stopped due to settlers slaughtering of Bison and the take over of the land. 
+                    We will look at how these practices are being brought back as a solution to climate change.Students will make the connection between 
+                    these practices and the impacts it has on underrepresented communities that are injustely being affected by climate change.
+                </p>
+            </div>
+            <div class = "flexbox-item flexbox-item-3"><img src = "RoadWashout.JPG" alt = "RoadWashout"></div>
+        </div>
+
+        <!--list of PIs-->
+        <h3><u> Unit Performance Indicators</u></h3>
+        <ul>
+            <li>Science Concepts: Change, Cause, & Effect (SC1c)</li>
+            <li>Science Practices: Analysis (SC2c)</li>
+        </ul>
+        
+        <!--create table with the unit details-->
+            <table>
+            <thead>
+                <style>
+                    table,
+                    td{border:1px solid #0a0909;} 
+                    thead{background-color:blanchedalmond;color:#0a0909;}
+                    th,td{padding:8px;}
+                </style>               
+            <tr>
+                <td><b># Lessons</b></td>
+                <td><b># Formatives</b></td>
+                <td><b>Type of Summative</b></td>
+            </tr>
+            </thead>
+            <tr>
+                <td >14</td>
+                <td>1</td>
+                <td>In class paper summative</td>
+            </tr>
+            
+        </table>
+       <!--when pressed, the button opens up tests questions-->
+        <button id="questionButton">Try Example Test Questions!</button>
+
+    </body>
+    <script>
+        const button = document.getElementById("questionButton");
+        const listItems = document.querySelectorAll('li');
+        
+        //use an eventlistener to open a page of test questions with the button is pressed
+        function handleClick() {
+            window.open("Unit3TestQuestions.html");
+        }
+
+        button.addEventListener("click", handleClick);
+
+        //add a listenerevent to highlight text when mouse hovers over it
+        listItems.forEach(item => {
+            item.addEventListener('mouseover', () => {
+                item.style.backgroundColor = "#9A031E"; 
+                item.style.color = "#E36414";
+            });
+
+            item.addEventListener('mouseout', () => {
+            item.style.backgroundColor = ''; 
+            });
+    });
+    </script>
+
+    <footer>
+       
+    </footer>
+</html>
